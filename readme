@@ -1,0 +1,118 @@
+
+Signature
+=========
+
+> "Sigform" for short.
+
+A custom format for Magic: The Gathering with a 1-of
+30-card deck, a 15-card land base deck, up to 3 signature
+spells, and a spell caster (similar to a commander).
+
+Note: Sigform is still a WIP. Expect game-breaking combos
+and general disbalance. This format is primarily made for
+my friends, and none of us are "pros" at MTG, this means
+we'll absolutely miss a LOT of potentially unbalanced
+cards, combos, and rules.
+
+Deck Building
+-------------
+
+  The deck in Sigform is comprised of four partitions:
+
+  1. The main deck, a 30-card deck with no duplicate cards.
+     Lands are not allowed in th main deck.
+  2. The land base deck, a 15-or-fewer-card deck which can
+     only contain lands. You can use as any basic lands as
+     you want, but non-basic lands have a max of 1, just
+     like the main deck.
+  3. Signature deck, these are your "prized" spells. You
+     may only use the following card types for a signature:
+       - Sorceries
+       - Instants
+       - Enchantments
+  4. A spell caster, this must be a single legendary
+     creature card or planeswalker.
+
+  Additional Notes:
+
+    - Cards from commander sets are allowed!
+    - The banlist is currently very empty, but this will
+      change as the format grows and I collect info from
+      players about balancing.
+
+Rules
+-----
+
+  The base rules are all the same, just that sigform layers
+  on some extra rules:
+
+  Signatures:
+
+    - You may cast cards from your signature deck as if
+      from your hand if your spell caster is on the
+      battlefield under your control.
+    - You may only cast ONE signature spell per turn.
+    - If you cast your spell caster this turn then you
+      cannot cast a signature spell this turn.
+
+  Spell Casters:
+
+    - If your spell caster ever leaves the battlefield, you
+      may return it to your spell caster zone, if so, its
+      mana cost increases by 2 colourless mana (i.e,
+      commander tax).
+    - Your spell caster functions as a commander, if a card
+      references a commander then your spell caster will be
+      used.
+    - In the event that you have multiple spell casters
+      (i.e, Friends Forever, Partner, Choose a Background,
+      etc), then only one must to be in play for you to
+      cast signature spells. This does not apply to
+      non-creatures. For example, if you have Choose a
+      Background and you cast your background, you still
+      cannot cast signature spells until your creature is
+      in play.
+
+  Land Deck:
+
+    - The top card of the land deck should be flipped
+      face-up at all times. You may play this card at any
+      time during your turn as if from your hand.
+
+Games
+-----
+
+  - Players begin with 20 life.
+  - Players start with 5 card hands.
+  - Players may mulligan, however each one reduces their
+    starting hand's draw by 1. Free mulligans should be
+    discouraged since the deck is only 30 cards. If you're
+    curious why: It's very similar to the reasoning for why
+    mulligans are not allowed in Yu-Gi-Oh; it makes your
+    deck vastly more consistent, perhaps to an unbalanced
+    amount.
+  - No commander damage.
+
+Misc
+----
+
+  These aren't rules, just some suggestions I have if you
+  want to get into Sigform :D
+
+  Use different sleeves for your main, land, signature
+  decks, and your spell caster(s)! You'll find it so much
+  easier, trust me.
+
+  Most decks will benefit from the signature spell system,
+  even plain artifact decks. Make it work with your
+  favourite deck, I'm sure that you'll be surprised.
+    This is my way of saying: please do not only play
+    red/blue spell casting decks :sob:. Niv Mizzit my
+    beloathed...
+
+  When you're first getting into Sigform, try making a few
+  decks. It's pretty quick to make and test a deck since
+  its so small compared to, say, a normal commander deck.
+  Making multiple will let you mess around with a variety
+  of playstyles and see how Sigform changes how you think
+  about deckbuilding.
